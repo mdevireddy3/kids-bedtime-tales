@@ -35,7 +35,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'cover',
     pageNumber: 1,
-    imageSrc: '/assets/aistudio/CoverPage_4b6defdf.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/CoverPage_4b6defdf.jpg`,
     title: 'Candy-Colored Bedtime Tales',
     subtitle: 'Timeless Stories of Kindness, Wisdom & Courage',
     shortLabel: 'Cover',
@@ -61,7 +61,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'ganesha',
     pageNumber: 2,
-    imageSrc: '/assets/aistudio/Ganesha_Parents_are_Universe_d5006bf7.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/Ganesha_Parents_are_Universe_d5006bf7.jpg`,
     title: 'The Circle of Love',
     subtitle: 'A Tale of Young Ganesha & Kartikeya',
     shortLabel: 'Ganesha',
@@ -98,7 +98,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'krishna',
     pageNumber: 3,
-    imageSrc: '/assets/aistudio/Krishna_BigWonders_69ce4272.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/Krishna_BigWonders_69ce4272.jpg`,
     title: 'The Universe in a Mouth',
     subtitle: 'A Tale of Little Krishna & Yashoda',
     shortLabel: 'Krishna',
@@ -135,7 +135,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'hanuman',
     pageNumber: 4,
-    imageSrc: '/assets/aistudio/Hanuman_TrueStrength_18bcf979.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/Hanuman_TrueStrength_18bcf979.jpg`,
     title: 'The Leap for the Sun',
     subtitle: 'A Tale of Little Hanuman',
     shortLabel: 'Hanuman',
@@ -172,7 +172,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'rama',
     pageNumber: 5,
-    imageSrc: '/assets/aistudio/Rama_Creativity_4dd7e947.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/Rama_Creativity_4dd7e947.jpg`,
     title: 'The Moon in the Water',
     subtitle: 'A Tale of Little Rama & Dasharatha',
     shortLabel: 'Rama',
@@ -209,7 +209,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'prahlada',
     pageNumber: 6,
-    imageSrc: '/assets/aistudio/Prahlada_Kindness_8d8dca12.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/Prahlada_Kindness_8d8dca12.jpg`,
     title: 'Faith in Every Pillar',
     subtitle: 'A Tale of Little Prahlada',
     shortLabel: 'Prahlada',
@@ -246,7 +246,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'yudhishthira',
     pageNumber: 7,
-    imageSrc: '/assets/aistudio/Yudhishthira_NeverWait_bdf80593.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/Yudhishthira_NeverWait_bdf80593.jpg`,
     title: 'The Drumbeat of Today',
     subtitle: 'A Tale of Yudhishthira & Bheema',
     shortLabel: 'Yudhishthira',
@@ -284,7 +284,7 @@ export const STORIES: StoryPage[] = [
   {
     id: 'back',
     pageNumber: 8,
-    imageSrc: '/assets/aistudio/BackPage_2e26f4a2.jpg',
+    imageSrc: `${import.meta.env.BASE_URL}assets/aistudio/BackPage_2e26f4a2.jpg`,
     title: 'Sweet Dreams & Good Deeds',
     subtitle: 'Bedtime Reflection',
     shortLabel: 'Reflection',

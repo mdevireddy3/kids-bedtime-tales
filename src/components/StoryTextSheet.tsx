@@ -1,4 +1,5 @@
 import { Play, Pause, Loader2, X } from 'lucide-react';
+import { NARRATION_ENABLED } from '../config';
 import { STORIES, type AccentTone } from '../data/stories';
 import type { NarrationStatus } from '../hooks/useNarration';
 
@@ -103,6 +104,7 @@ export function StoryTextSheet({
                     <p className="text-xs text-ink-muted">{story.subtitle}</p>
                   </div>
 
+                  {NARRATION_ENABLED && (
                   <button
                     type="button"
                     onClick={() => {
@@ -136,6 +138,7 @@ export function StoryTextSheet({
                       </>
                     )}
                   </button>
+                  )}
                 </div>
 
                 <div className="space-y-2.5">

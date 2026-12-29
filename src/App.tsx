@@ -27,6 +27,7 @@ import {
   spreadToPrimaryPage,
 } from './data/stories';
 import { soundEngine } from './audio/soundEngine';
+import { NARRATION_ENABLED } from './config';
 import { useViewportMode } from './hooks/useViewportMode';
 import { useNarration } from './hooks/useNarration';
 import { FlipBookStage } from './components/FlipBookStage';
@@ -371,7 +372,7 @@ export default function App() {
         />
 
         {/* Compact Floating Narration Status Strip (only visible when narrating or on error) */}
-        {(narration.status !== 'idle' || narration.errorMessage) && (
+        {NARRATION_ENABLED && (narration.status !== 'idle' || narration.errorMessage) && (
           <div className="modal-enter pointer-events-auto absolute bottom-2 left-1/2 z-20 flex max-w-[calc(100vw-24px)] -translate-x-1/2 items-center gap-2.5 rounded-full border border-hairline bg-white/95 px-3.5 py-1.5 shadow-lg backdrop-blur-md">
             {narration.status === 'error' ? (
               <>
@@ -509,6 +510,7 @@ export default function App() {
 
         {/* Read Aloud + Next */}
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          {NARRATION_ENABLED && (
           <button
             type="button"
             onClick={handleReadCurrent}
@@ -542,6 +544,7 @@ export default function App() {
                 : 'Read'}
             </span>
           </button>
+          )}
 
           <button
             type="button"
