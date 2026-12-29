@@ -1,0 +1,6 @@
+{
+  "name": "Candy-Colored Bedtime Tales",
+  "description": "A mobile-friendly 8-page interactive 3D flip book of timeless Indian wisdom tales with page-turn sounds, optional bedtime music, tap-to-zoom, and read-aloud story narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
